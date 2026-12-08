@@ -18,7 +18,7 @@ The harness covers evidence review, presentation choices, analysis, editorial st
 
 ## Use in a project
 
-1. Copy [data-analysis-harness.md](data-analysis-harness.md) into your project's `docs/` directory.
+1. Copy `data-analysis-harness.md`, `TOOL_SELECTION.md`, `tools/registry.yml` and `benchmarks/README.md` into your project’s `docs/` directory, preserving their relative paths.
 2. Add the following instruction to the project's root `AGENTS.md`.
 3. Record the project's source paths, approved scope, build commands and review requirements in its local instructions.
 
@@ -26,11 +26,12 @@ The harness covers evidence review, presentation choices, analysis, editorial st
 ## Data analysis
 
 Follow [the data analysis harness](docs/data-analysis-harness.md) for evidence,
-presentation, writing and review. Use the project-specific scope, source paths,
+presentation, writing and review. Before research, follow
+[tool selection](docs/TOOL_SELECTION.md). Use the project-specific scope, source paths,
 build commands and review requirements documented in this repository.
 ```
 
-The complete workflow, editorial rules and upstream license notice travel in one file. Review updates to this repository before replacing a project's copy.
+The adoption bundle includes the workflow, tool-selection guide, candidate registry and pilot plan. The editorial rules and upstream license notice are embedded in the harness. Review updates to this repository before replacing a project's copy.
 
 ## Editorial guide
 
@@ -52,3 +53,9 @@ The source attribution, pinned revision and MIT notice appear alongside the copi
 The workflow was developed in the Alberta population and education spending project. This repository provides a standalone home for copying and maintaining the approved harness.
 
 [Original harness](https://github.com/casruta/AB-Population-Increase-vs-Education-Spending/blob/80af25e1787bae633ebf8d694a1fbd580e400ff1/docs/data-analysis-harness.md)
+
+## Research tools
+
+[Selection guide](TOOL_SELECTION.md) · [Candidate registry](tools/registry.yml) · [Pilot plan and next steps](benchmarks/README.md)
+
+Agents select tools for the question and source format, record acceptance criteria, and escalate after observed gaps. Registry candidates require project benchmarks before becoming validated defaults.
