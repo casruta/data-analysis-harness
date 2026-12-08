@@ -2,6 +2,10 @@
 
 A reusable workflow for data-heavy projects using official Government of Canada and Government of Alberta sources. Apply it to briefings, reports, tables, charts, and exploratory analysis. This guide is independent of the repository's topic, folder layout, and plotting library.
 
+## Research tool selection
+
+For every research task, follow [the tool-selection guide](TOOL_SELECTION.md). Use the [capability registry](tools/registry.yml) to select relevant tools and record the selection, acceptance checks and escalation decisions in project research notes. Establish tool fitness through [representative pilots](benchmarks/README.md).
+
 ## 1. Define the question and verify the evidence
 
 - Identify the decision or question, audience, and requested output. Ask only for missing details that would materially change the result.
@@ -214,4 +218,4 @@ SOFTWARE.
 
 ## Adopt this guide in another repository
 
-Copy the guide into the repository and link to it from its root `AGENTS.md`. Keep these details local instead of changing the guide: the source snapshot and evidence paths, approved scopes and definitions, build and test commands, preferred rendering tools, output locations, and review requirements. Reuse the destination repository's existing checks before adding new ones.
+Copy this guide together with `TOOL_SELECTION.md`, `tools/registry.yml` and `benchmarks/README.md`, preserving their relative paths. Link the guide and tool-selection workflow from the destination repository’s root `AGENTS.md`. Keep these details local instead of changing the guide: the source snapshot and evidence paths, approved scopes and definitions, build and test commands, preferred rendering tools, output locations, and review requirements. Reuse the destination repository's existing checks before adding new ones.
