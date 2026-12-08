@@ -1,0 +1,54 @@
+# Data Analysis Harness
+
+A reusable workflow for turning official government data into reproducible findings, clear charts and readable reports.
+
+The harness covers evidence review, presentation choices, analysis, editorial style and publication checks. Its sourcing rules focus on Government of Canada and Government of Alberta data.
+
+[Read the complete harness](data-analysis-harness.md) · [Writing and editorial rules](data-analysis-harness.md#writing-and-editorial-style) · [Adoption instructions](#use-in-a-project)
+
+## Workflow
+
+| Stage | What the harness asks you to do |
+| --- | --- |
+| Question and evidence | Define the question and audience. Record official sources, periods, units, coverage and data status. |
+| Presentation | Choose a format suited to the comparison and obtain approval when required. |
+| Analysis and output | Keep calculations reproducible, save plotted data and use accessible visualizations. |
+| Writing | State findings directly, preserve qualifications and follow the full Velocity editorial rules. |
+| Review | Check sources, calculations, rendered outputs and unresolved limitations before handoff. |
+
+## Use in a project
+
+1. Copy [data-analysis-harness.md](data-analysis-harness.md) into your project's `docs/` directory.
+2. Add the following instruction to the project's root `AGENTS.md`.
+3. Record the project's source paths, approved scope, build commands and review requirements in its local instructions.
+
+```markdown
+## Data analysis
+
+Follow [the data analysis harness](docs/data-analysis-harness.md) for evidence,
+presentation, writing and review. Use the project-specific scope, source paths,
+build commands and review requirements documented in this repository.
+```
+
+The complete workflow, editorial rules and upstream license notice travel in one file. Review updates to this repository before replacing a project's copy.
+
+## Editorial guide
+
+The harness includes nine verbatim sections from the Government of Alberta's Velocity White Papers Volume Two style guide. The sections cover purpose, paper structure, voice rules, author voice, forbidden patterns, figures, tables, source fidelity and the agent checklist.
+
+The source attribution, pinned revision and MIT notice appear alongside the copied sections. References to the original author, team and source material apply to the corresponding people and sources in the adopting project. The paper structure applies to white papers.
+
+[Editorial rules](data-analysis-harness.md#writing-and-editorial-style) · [Original Velocity guide](https://github.com/GovAlta/THE-VELOCITY-WHITE-PAPERS/blob/ab4ce6dea46b9a02c065391797e9ffeefcd1446d/style-guide/01-style-guide.md)
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| [data-analysis-harness.md](data-analysis-harness.md) | Complete portable workflow and editorial rules |
+| [AGENTS.md](AGENTS.md) | Instructions for maintaining this repository |
+
+## Origin
+
+The workflow was developed in the Alberta population and education spending project. This repository provides a standalone home for copying and maintaining the approved harness.
+
+[Original harness](https://github.com/casruta/AB-Population-Increase-vs-Education-Spending/blob/80af25e1787bae633ebf8d694a1fbd580e400ff1/docs/data-analysis-harness.md)
