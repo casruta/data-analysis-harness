@@ -1,6 +1,6 @@
 # Maintaining the data analysis harness
 
-Follow [data-analysis-harness.md](data-analysis-harness.md) when editing this repository.
+Follow [data-analysis-harness.md](data-analysis-harness.md) when editing this repository. Keep the [visualization style guide](DATA_VISUALIZATION_STYLE.md) and its [Matplotlib preset](styles/github-dark.mplstyle) in sync.
 
 Keep the workflow portable. Put project-specific datasets, paths, build commands and outputs in the adopting project's instructions.
 

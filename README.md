@@ -4,21 +4,21 @@ A reusable workflow for turning official government data into reproducible findi
 
 The harness covers evidence review, presentation choices, analysis, editorial style and publication checks. Its sourcing rules focus on Government of Canada and Government of Alberta data.
 
-[Read the complete harness](data-analysis-harness.md) · [GitHub README reports](data-analysis-harness.md#github-readme-report) · [Writing and editorial rules](data-analysis-harness.md#writing-and-editorial-style) · [Adoption instructions](#use-in-a-project)
+[Read the complete harness](data-analysis-harness.md) · [Data visualization style](DATA_VISUALIZATION_STYLE.md) · [GitHub README reports](data-analysis-harness.md#github-readme-report) · [Writing and editorial rules](data-analysis-harness.md#writing-and-editorial-style) · [Adoption instructions](#use-in-a-project)
 
 ## Workflow
 
 | Stage | What the harness asks you to do |
 | --- | --- |
 | Question and evidence | Define the question and audience. Record official sources, periods, units, coverage and data status. |
-| Presentation | Choose a format suited to the comparison and obtain approval when required. |
+| Presentation | Choose a format suited to the comparison and apply the shared [visualization style](DATA_VISUALIZATION_STYLE.md). Obtain approval when required. |
 | Analysis and output | Publish the complete GitHub report in the project README, with all final visuals, their data, and the methods and limitations needed to assess the findings. |
 | Writing | State findings directly, preserve qualifications and follow the full Velocity editorial rules. |
 | Review | Check sources, calculations, rendered outputs and unresolved limitations before handoff. |
 
 ## Use in a project
 
-1. Copy `data-analysis-harness.md`, `TOOL_SELECTION.md`, `tools/registry.yml` and `benchmarks/README.md` into your project’s `docs/` directory, preserving their relative paths.
+1. Copy `data-analysis-harness.md`, `DATA_VISUALIZATION_STYLE.md`, `styles/github-dark.mplstyle`, `TOOL_SELECTION.md`, `tools/registry.yml`, and `benchmarks/README.md` into your project’s `docs/` directory, preserving their relative paths.
 2. Add the following instruction to the project's root `AGENTS.md`.
 3. Record the project's source paths, approved scope, build commands and review requirements in its local instructions.
 
@@ -29,10 +29,11 @@ Follow [the data analysis harness](docs/data-analysis-harness.md) for evidence,
 presentation, writing and review. Before research, follow
 [tool selection](docs/TOOL_SELECTION.md). Use the project-specific scope, source paths,
 build commands and review requirements documented in this repository.
-Use the root README as the report for analyses published on GitHub.
+Use the root README as the report for analyses published on GitHub. Apply the
+[data visualization style guide](docs/DATA_VISUALIZATION_STYLE.md) to final charts.
 ```
 
-The adoption bundle includes the workflow, tool-selection guide, candidate registry and pilot plan. The editorial rules and upstream license notice are embedded in the harness. Review updates to this repository before replacing a project's copy.
+The adoption bundle includes the workflow, visualization style guide and preset, tool-selection guide, candidate registry, and pilot plan. The editorial rules and upstream license notice are embedded in the harness. Review updates to this repository before replacing a project's copy.
 
 ## Editorial guide
 
@@ -47,6 +48,8 @@ The source attribution, pinned revision and MIT notice appear alongside the copi
 | File | Purpose |
 | --- | --- |
 | [data-analysis-harness.md](data-analysis-harness.md) | Complete portable workflow and editorial rules |
+| [DATA_VISUALIZATION_STYLE.md](DATA_VISUALIZATION_STYLE.md) | GitHub Dark chart typography, palette, layout, and exports |
+| [styles/github-dark.mplstyle](styles/github-dark.mplstyle) | Reusable Matplotlib settings for the chart style |
 | [AGENTS.md](AGENTS.md) | Instructions for maintaining this repository |
 
 ## Origin
