@@ -4,7 +4,7 @@ A reusable workflow for turning official government data into reproducible findi
 
 The harness covers evidence review, presentation choices, analysis, editorial style and publication checks. Its sourcing rules focus on Government of Canada and Government of Alberta data.
 
-[Read the complete harness](data-analysis-harness.md) · [Writing and editorial rules](data-analysis-harness.md#writing-and-editorial-style) · [Adoption instructions](#use-in-a-project)
+[Read the complete harness](data-analysis-harness.md) · [GitHub README reports](data-analysis-harness.md#github-readme-report) · [Writing and editorial rules](data-analysis-harness.md#writing-and-editorial-style) · [Adoption instructions](#use-in-a-project)
 
 ## Workflow
 
@@ -12,7 +12,7 @@ The harness covers evidence review, presentation choices, analysis, editorial st
 | --- | --- |
 | Question and evidence | Define the question and audience. Record official sources, periods, units, coverage and data status. |
 | Presentation | Choose a format suited to the comparison and obtain approval when required. |
-| Analysis and output | Keep calculations reproducible, save plotted data and use accessible visualizations. |
+| Analysis and output | Publish the complete GitHub report in the project README, with all final visuals, their data, and the methods and limitations needed to assess the findings. |
 | Writing | State findings directly, preserve qualifications and follow the full Velocity editorial rules. |
 | Review | Check sources, calculations, rendered outputs and unresolved limitations before handoff. |
 
@@ -29,6 +29,7 @@ Follow [the data analysis harness](docs/data-analysis-harness.md) for evidence,
 presentation, writing and review. Before research, follow
 [tool selection](docs/TOOL_SELECTION.md). Use the project-specific scope, source paths,
 build commands and review requirements documented in this repository.
+Use the root README as the report for analyses published on GitHub.
 ```
 
 The adoption bundle includes the workflow, tool-selection guide, candidate registry and pilot plan. The editorial rules and upstream license notice are embedded in the harness. Review updates to this repository before replacing a project's copy.
