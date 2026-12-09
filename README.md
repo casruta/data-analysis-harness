@@ -35,7 +35,7 @@ The adoption bundle includes the workflow, tool-selection guide, candidate regis
 
 ## Editorial guide
 
-The harness includes nine verbatim sections from the Government of Alberta's Velocity White Papers Volume Two style guide. The sections cover purpose, paper structure, voice rules, author voice, forbidden patterns, figures, tables, source fidelity and the agent checklist.
+The harness includes eleven sections from the Government of Alberta's Velocity White Papers Volume Two style guide. The sections cover purpose, paper structure, voice rules, author voice, forbidden patterns, figures, tables, source fidelity, narration, cross-links and the agent checklist.
 
 The source attribution, pinned revision and MIT notice appear alongside the copied sections. References to the original author, team and source material apply to the corresponding people and sources in the adopting project. The paper structure applies to white papers.
 

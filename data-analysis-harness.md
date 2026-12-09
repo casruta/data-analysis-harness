@@ -131,12 +131,12 @@ Describe the whole program as it stands, and say when it is still in progress. D
 
 Each kind of source has one job.
 
-| Source | Authority on | How to use it |
-| --- | --- | --- |
-| Author's transcript or prose | Voice, argument, framing, coined terms | Keep his wording. Turn speech into sentences only where it is garbled. |
-| Live sessions, classes and program recordings | Argument, examples, facts | Take the content and write it in paper style. Do not paste the live speech: it is long-form and winding, and it reads as conversation. |
-| Code, repos, data sets | Facts: names, counts, behaviour, costs | Read the real files. Use real identifiers and real numbers. |
-| Linked documents and web pages | External facts and figures | Read every source he names. Cite it where it supports a claim. |
+| **Source**                                    | **Authority on**                       | **How to use it**                                                                                                                      |
+| --------------------------------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Author's transcript or prose                  | Voice, argument, framing, coined terms | Keep his wording. Turn speech into sentences only where it is garbled.                                                                 |
+| Live sessions, classes and program recordings | Argument, examples, facts              | Take the content and write it in paper style. Do not paste the live speech: it is long-form and winding, and it reads as conversation. |
+| Code, repos, data sets                        | Facts: names, counts, behaviour, costs | Read the real files. Use real identifiers and real numbers.                                                                            |
+| Linked documents and web pages                | External facts and figures             | Read every source he names. Cite it where it supports a claim.                                                                         |
 
 When the code and the transcript disagree on a fact, the code wins on the fact. Flag the difference to the author and keep his framing.
 
@@ -152,6 +152,34 @@ Use these markers instead of guessing:
 Expand, do not compress. A draft is normally longer than the author's notes. Every point he makes for this paper goes in, unless it belongs to another paper, in which case it moves there with a link.
 
 Every handoff ends with a coverage check. List each point, number, incident and source the author gave. Mark each one as woven in (with its section), moved to another paper (with the link) or flagged with a marker. Anything unmarked was dropped and goes back in.
+
+## Narration
+
+The audio narration reads the title, subtitle, abstract, headings and body paragraphs. Pull quotes are not narrated, because a pull quote repeats a sentence of the body. Tables, figures, key statistics and draft markers are not narrated. Read a draft as a listener hears it: a repeated example or a dated incident is more obvious aloud.
+
+## Cross-Links
+
+Papers link to each other with short inline references, such as "see Paper 9, The AI Factory: Orchestration and Observation (Nexus)." A link is a pointer for the reader. It is never a prerequisite.
+
+Each paper on the site has a five-character ID, such as `p7p2k` for The Well-Built Harness, and lives at `/paper/<id>`.
+
+The CMS syntax, confirmed against the site code on 2026-11-22:
+
+- **Inline link.** Markdown inside any text field: `[The Well-Built Harness](/paper/p7p2k)`. The site adds the reader's language prefix.
+- **Related Papers block.** The paper JSON lists IDs in a top-level `"related": ["p7p2k", "eujjc"]` array, and the body ends with a `{ "type": "related" }` block that renders them as cards.
+
+These Volume Two topics continue a Volume One paper and must restate it briefly:
+
+| **Volume Two topic**              | **Volume One paper**                                        |
+| --------------------------------- | ----------------------------------------------------------- |
+| Nexus 2.0                         | The AI Factory: Orchestration and Observation (Nexus)       |
+| Rebuilding the Academy            | The AI Academy: Investing in People                         |
+| The Velocity Procurement Approach | Taking the Hill: Innovating on Procurement with AI Insights |
+| Hill Climbing and RSI             | Measuring Failure and Success                               |
+| Open Models papers                | The Agentic Technology Stack                                |
+| Simulations and Recreation papers | Simulation: Government 3.0                                  |
+
+When detail belongs to another paper, give one sentence and a link instead of the full treatment.
 
 ## Agent Checklist
 
